@@ -15,7 +15,7 @@ python -m venv .venv
 pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
-API: `http://localhost:8000`
+
 
 ## 2) Lancer le frontend
 ```bash
@@ -23,7 +23,7 @@ cd frontend
 npm install
 npm run dev
 ```
-App: `http://localhost:5173`
+
 
 ## Dataset
 - Si `backend/data/diabetes.csv` existe, il est utilise pour l'entrainement.
