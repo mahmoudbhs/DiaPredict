@@ -1,0 +1,75 @@
+{
+  "dataset_rows": 253096,
+  "features": [
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "BMI",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "GenHlth",
+    "MentHlth",
+    "PhysHlth",
+    "DiffWalk",
+    "Sex",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "target": "diabetes",
+  "selected_model": "RandomForest",
+  "decision_threshold": 0.5199999999999998,
+  "metrics": {
+    "accuracy": 0.7532,
+    "precision": 0.3594,
+    "recall": 0.7235,
+    "f1": 0.4802,
+    "roc_auc": 0.8232
+  },
+  "confusion_matrix": {
+    "labels": [
+      0,
+      1
+    ],
+    "matrix": [
+      [
+        32353,
+        10289
+      ],
+      [
+        2206,
+        5772
+      ]
+    ]
+  },
+  "feature_importance": {
+    "HighBP": 0.18666537116015136,
+    "HighChol": 0.09306270215240699,
+    "CholCheck": 0.00955553769500584,
+    "BMI": 0.1428255336910252,
+    "Smoker": 0.006641201615400268,
+    "Stroke": 0.005950518258241756,
+    "HeartDiseaseorAttack": 0.025312637745827433,
+    "PhysActivity": 0.01108775060009167,
+    "Fruits": 0.00601273925646652,
+    "Veggies": 0.005463258240079534,
+    "HvyAlcoholConsump": 0.009185526295848142,
+    "AnyHealthcare": 0.0036362349153790403,
+    "NoDocbcCost": 0.004480356076529038,
+    "GenHlth": 0.21458311893501633,
+    "MentHlth": 0.01783453683700417,
+    "PhysHlth": 0.03317807646432382,
+    "DiffWalk": 0.04784453442408939,
+    "Sex": 0.010558154092146409,
+    "Age": 0.10671894988563359,
+    "Education": 0.0191580458192307,
+    "Income": 0.04024521584010278
+  }
+}

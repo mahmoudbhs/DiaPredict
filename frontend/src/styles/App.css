@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Segoe UI", "Nunito Sans", "Trebuchet MS", sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply m-0 min-h-screen text-slate-900;
+  background:
+    radial-gradient(1200px 500px at -5% -10%, #99f6e4 0%, transparent 60%),
+    radial-gradient(900px 420px at 100% 0%, #bfdbfe 0%, transparent 60%),
+    linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+.dark body {
+  @apply text-slate-100;
+  background:
+    radial-gradient(1200px 500px at -5% -10%, #0f2f3f 0%, transparent 60%),
+    radial-gradient(900px 420px at 100% 0%, #0a2540 0%, transparent 60%),
+    linear-gradient(180deg, #090f1c 0%, #101a2b 100%);
+}
+
+@layer components {
+  .card {
+    @apply bg-white/90 dark:bg-slate-900/85 backdrop-blur rounded-2xl border border-slate-200 dark:border-slate-700 shadow-lg p-5;
+  }
+
+  .input {
+    @apply w-full border border-slate-300 dark:border-slate-600 rounded-xl px-3 py-2 outline-none bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:ring-2 focus:ring-cyan-200 dark:focus:ring-cyan-700;
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded-xl font-semibold transition-all duration-200;
+  }
+
+  .btn-primary {
+    @apply btn bg-teal-700 text-white hover:bg-teal-800 dark:bg-cyan-600 dark:hover:bg-cyan-500 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .btn-soft {
+    @apply btn bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700;
+  }
+
+  .field {
+    @apply text-sm text-slate-700 dark:text-slate-200 flex flex-col gap-1;
+  }
+
+  .alert-info {
+    @apply rounded-xl border border-sky-200 dark:border-sky-700 bg-sky-50 dark:bg-sky-950/40 px-3 py-2 text-sm text-slate-700 dark:text-slate-200;
+  }
+
+  .alert-success {
+    @apply rounded-xl border border-emerald-200 dark:border-emerald-700 bg-emerald-50 dark:bg-emerald-950/40 px-3 py-2 text-sm text-slate-700 dark:text-slate-200;
+  }
+
+  .alert-error {
+    @apply rounded-xl border border-rose-300 dark:border-rose-700 bg-rose-50 dark:bg-rose-950/40 px-3 py-2 text-sm text-rose-800 dark:text-rose-200;
+  }
+}
+
+table tr {
+  @apply border-slate-200 dark:border-slate-700;
+}
